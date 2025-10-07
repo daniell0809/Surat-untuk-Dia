@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surat dari hati aku untuk si Dia</title>
+  <style>
+    body {
+      background-color: #000;
+      color: #f2f2f2;
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 700px;
+      padding: 40px;
+      line-height: 1.8;
+      font-size: 1rem;
+      opacity: 0;
+      animation: fadeIn 3s ease forwards;
+    }
+
+    h1 {
+      text-align: center;
+      font-weight: 600;
+      font-size: 1.5rem;
+      margin-bottom: 30px;
+      color: #fff;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    p {
+      margin-bottom: 20px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-style: italic;
+      color: #cfcfcf;
+    }
+
+    audio {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/22/audio_1b5f83db4d.mp3?filename=piano-ambient-110379.mp3" type="audio/mp3">
+  </audio>
+
+  <div class="container">
+    <h1>Surat dari hati aku untuk si Dia.</h1>
+
+    <p>Dia yang membuat aku jatuh cinta pada waktu aku mati rasa. Dia yang membuat aku percaya dengan kata-kata "cinta" kembali. Dia yang meyakinkan cinta di antara kami berdua walaupun dirinya sendiri tidak tahu apa itu cinta.</p>
+
+    <p>Dia yang paling berusaha dalam memulihkan kepercayaan aku. Dia yang membuat aku suka dengan lagu-lagu lama. Dia yang membuat aku menjadi tenang di saat rumah tidak seperti rumah. Dia lah kebahagiaan alami.</p>
+
+    <p>Dia orang pertama yang berjaya mengubah aku sepenuhnya walaupun bukan dengannya. Dia lah pertama dalam segalanya, bahkan hubungan lama yang dulu itu tiada makna dalam kehidupan aku setelah berjumpa dengan dia.</p>
+
+    <p>Kadang aku terfikir kalau bahagia kita boleh disimpan dalam bentuk kenangan, mungkin aku penuhkan satu dunia dengan bayangan wajah dia. Sebab dari awal dia pun bukan seseorang yang hadir dan pergi dalam kehidupan aku. Dia bagaikan cahaya yang datang tanpa aku tahu aku perlukan cahaya tu.</p>
+
+    <p>Setiap kali aku tengok dia tersenyum, ada sesuatu dalam diri aku jadi tenang. Aku suka cara dia bercakap, cara dia ketawa, cara dia selalu berpandangan jauh dalam sesuatu perkara. Macam seluruh dunia berhenti sekejap untuk bagi ruang aku hargai kewujudan diri dia.</p>
+
+    <p>Masa tu, semuanya terasa mudah. Cukup dengan diam yang tak canggung. Dan aku masih ingat betapa lembutnya cara dia layan aku macam aku ni sesuatu yang berharga, walau sebenarnya aku sendiri belum tahu cara nak sayang diri aku dengan betul. Dia buat aku nampak diri aku dari sudut yang aku tak pernah tengok sebelum ni.</p>
+
+    <p>Untuk seketika, aku rasa cukup. Cukup untuk percaya yang cinta bukan sekadar perkataan, tapi rasa yang hidup dalam setiap perbuatan kecil.</p>
+
+    <p>Tapi kebahagiaan tu tak pernah datang tanpa ujian. Waktu dia mula hilang arah, aku tahu dunia dalam kepala dia tak pernah tenang. Aku nampak cara dia lawan diri sendiri, cara dia cuba percaya tapi diserang ragu-ragu yang datang entah dari mana.</p>
+
+    <p>Aku masih ingat malam-malam di mana aku cuma boleh duduk, dengar dia bercerita tentang ketakutan yang dia sendiri tak tahu puncanya. Aku cuba faham, sungguh, tapi kadang aku tersilap langkah. Niat aku nak lindung, tapi cara aku mungkin buat diri dia rasa terkurung. Dan di situlah semuanya mula retak.</p>
+
+    <p>Aku nampak dia mula menjauh, bukan sebab dia benci, tapi sebab dia takut. Takut aku akhirnya tinggalkan dia macam orang lain pernah buat. Aku tahu itu. Tapi kenapa? Kenapa waktu aku mula belajar untuk tak lari, kau mula meragukan niat aku?</p>
+
+    <p>Kenapa waktu aku mula berjanji untuk tak lepaskan tangan kau lagi, kau mula fikir aku akan jadi sama macam dulu? Aku bukan datang untuk betulkan semua benda dalam hidup kau. Aku cuma nak ada di sisi, pegang tangan kau waktu dunia terasa terlalu berat.</p>
+
+    <p>Tapi mungkin aku datang terlalu awal, waktu dia sendiri masih berdarah dari luka lama. Mungkin aku jadi cermin yang buat dia teringat semula pada semua kesakitan tu. Dan walaupun aku nak tolong, aku tahu ada bahagian dalam diri dia yang tak boleh aku sentuh, tak boleh aku ubah.</p>
+
+    <p>Aku pernah rasa kecewa. Bukan sebab dia berubah, tapi sebab aku tak tahu macam mana nak buat dia percaya aku betul-betul ikhlas. Aku ubah diri aku, aku belajar untuk jadi lebih sabar, lebih terbuka, lebih lembut. Aku lepaskan ego aku sebab aku fikir, kalau aku cukup baik, mungkin dia akan berhenti rasa takut.</p>
+
+    <p>Tapi manusia bukan puzzle yang boleh dibaiki dengan kesempurnaan. Kadang, cinta pun tak cukup untuk sembuhkan apa yang dunia dah rosakkan dalam diri seseorang. Dan akhirnya, bila dia pergi, aku tak sempat cakap semuanya.</p>
+
+    <p>Tak sempat cakap yang aku tak pernah marah. Tak sempat cakap yang aku faham. Dan tak sempat cakap yang walaupun kau jauh, aku masih di tempat yang sama menunggu. Bukan sebab tak boleh move on, tapi sebab aku masih percaya pada ketulusan yang dulu pernah ada antara kita.</p>
+
+    <p>Aku tahu dia letih dan aku harap sekarang dia dah jumpa ketenangan, walau bukan dengan aku. Aku harap setiap kali dia pandang cermin, dia nampak seseorang yang sedang berjuang tapi tetap cantik dengan caranya sendiri.</p>
+
+    <p>Sebab itu kau tak sempurna, tapi selalu jujur seperti selalunya, selalu hidup dengan hati yang besar walaupun dunia sering kali kejam. Aku bukan nak tarik dia balik. Aku cuma nak dia tahu tak kira berapa jauh kau pergi, ada seseorang yang pernah belajar erti sabar dan kasih sayang daripada kau. Seseorang yang masih percaya kau boleh sembuh.</p>
+
+    <p>Aku tak akan janji untuk tunggu, tapi aku janji untuk kekal mendoakan. Sebab cinta sebenar bukan tentang siapa yang menang atau siapa yang tinggal, tapi tentang siapa yang masih ikhlas walaupun segalanya dah berakhir.</p>
+
+    <footer>Kalau dunia terasa senyap, ingatlah ada jiwa yang masih di sini walau tak lagi kau lihat.</footer>
+  </div>
+</body>
+</html>
